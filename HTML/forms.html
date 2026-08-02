@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <h1>login Form</h1>
+    <form action="result.html">
+        Name: <input type="text" name="username" value="Enter Name" required>
+        Password: <input type="password" name="pwd" value="Enter Password" required>
+        <input type="Submit" value="Login">
+
+        <label for="user">Enter Name:</label>
+        <input id="user" type="text">
+
+        <h3>Are you married</h3>
+        <label for="ma">yes</label>
+        
+        <input id="ma" type="radio" name="marry" value="Married">
+        <label for="nm">no</label>
+        <input id="nm" type="radio" name="marry" value="Unmarried">
+    </form> 
+
+    <form action="result.html">
+        Enter Payment Mode:
+        <select name="pmode" id="">
+            <option value="ccard">Credit card</option>
+            <option value="dcard">Dedit card</option>
+            <option value="netb">Net Banking</option>
+            <option value="papl">Paypal</option>
+        </select>
+    </form>
+
+    <form action="result.html">
+        Choose your Languages:
+        <input type="checkbox" name="language" value="eng">English
+        <input type="checkbox" name="language" value="hindi" checked>Hindi
+        <input type="checkbox" name="language" value="marathi">Marathi
+        <input type="submit" value="submit">
+    </form>
+
+
+    <form action="result.html">
+        Enter Your feedback:
+        <textarea name="feedback" id="" rows="8" cols="20"></textarea> <br>
+        <input type="submit" value="Submit feedback">
+    </form>
+</body> 
+</html>
